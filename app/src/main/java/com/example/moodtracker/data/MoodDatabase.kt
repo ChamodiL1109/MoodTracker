@@ -24,7 +24,7 @@ abstract class MoodDatabase : RoomDatabase() {
                     .build()
                 INSTANCE = instance
                 instance
-            }
+            }//
         }
     }
 }

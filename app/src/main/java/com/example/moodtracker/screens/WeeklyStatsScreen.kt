@@ -102,7 +102,7 @@ fun WeeklyStatsScreen(
                     ),
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(300.dp)
+                        .height(300.dp)//
                 )
 
                 Spacer(modifier = Modifier.height(24.dp))
